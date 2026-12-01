@@ -1,0 +1,3093 @@
+[
+ {
+  "sec": "intro",
+  "who": "S",
+  "text": "\u2026and the children gather 'round the table\u2026",
+  "words": [
+   {
+    "w": "\u2026and",
+    "t": 5.6,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 5.76,
+    "m": true
+   },
+   {
+    "w": "children",
+    "t": 5.92,
+    "m": true
+   },
+   {
+    "w": "gather",
+    "t": 9.12,
+    "m": true
+   },
+   {
+    "w": "'round",
+    "t": 9.68,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 10.64,
+    "m": true
+   },
+   {
+    "w": "table\u2026",
+    "t": 10.8,
+    "m": true
+   }
+  ],
+  "t": 5.6
+ },
+ {
+  "sec": "intro",
+  "who": "S",
+  "text": "\u2026and the children gather 'round the table\u2026",
+  "words": [
+   {
+    "w": "\u2026and",
+    "t": 13.76,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 13.92,
+    "m": true
+   },
+   {
+    "w": "children",
+    "t": 14.08,
+    "m": true
+   },
+   {
+    "w": "gather",
+    "t": 15.44,
+    "m": true
+   },
+   {
+    "w": "'round",
+    "t": 15.76,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 16.4,
+    "m": true
+   },
+   {
+    "w": "table\u2026",
+    "t": 16.56,
+    "m": true
+   }
+  ],
+  "t": 13.76
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Fourteen twenty-one, no postcard, no pose",
+  "words": [
+   {
+    "w": "Fourteen",
+    "t": 31.88,
+    "m": true
+   },
+   {
+    "w": "twenty-one,",
+    "t": 32.36,
+    "m": true
+   },
+   {
+    "w": "no",
+    "t": 33.2,
+    "m": true
+   },
+   {
+    "w": "postcard,",
+    "t": 33.36,
+    "m": true
+   },
+   {
+    "w": "no",
+    "t": 34.08,
+    "m": true
+   },
+   {
+    "w": "pose",
+    "t": 34.44,
+    "m": false
+   }
+  ],
+  "t": 31.88
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Wampanoag ground where the corn and the river rose",
+  "words": [
+   {
+    "w": "Wampanoag",
+    "t": 34.8,
+    "m": true
+   },
+   {
+    "w": "ground",
+    "t": 35.52,
+    "m": true
+   },
+   {
+    "w": "where",
+    "t": 35.72,
+    "m": false
+   },
+   {
+    "w": "the",
+    "t": 35.92,
+    "m": true
+   },
+   {
+    "w": "corn",
+    "t": 36.08,
+    "m": true
+   },
+   {
+    "w": "and",
+    "t": 36.48,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 36.56,
+    "m": true
+   },
+   {
+    "w": "river",
+    "t": 36.64,
+    "m": true
+   },
+   {
+    "w": "rose",
+    "t": 37.04,
+    "m": true
+   }
+  ],
+  "t": 34.8
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Massasoit came with a treaty in his fist",
+  "words": [
+   {
+    "w": "Massasoit",
+    "t": 37.44,
+    "m": true
+   },
+   {
+    "w": "came",
+    "t": 38.24,
+    "m": true
+   },
+   {
+    "w": "with",
+    "t": 38.48,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 38.6,
+    "m": false
+   },
+   {
+    "w": "treaty",
+    "t": 38.72,
+    "m": true
+   },
+   {
+    "w": "in",
+    "t": 39.2,
+    "m": true
+   },
+   {
+    "w": "his",
+    "t": 39.28,
+    "m": true
+   },
+   {
+    "w": "fist",
+    "t": 39.44,
+    "m": true
+   }
+  ],
+  "t": 37.44
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Not a friendship bracelet, not a harvest kiss",
+  "words": [
+   {
+    "w": "Not",
+    "t": 39.84,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 40.08,
+    "m": true
+   },
+   {
+    "w": "friendship",
+    "t": 40.16,
+    "m": true
+   },
+   {
+    "w": "bracelet,",
+    "t": 40.72,
+    "m": true
+   },
+   {
+    "w": "not",
+    "t": 41.52,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 41.68,
+    "m": true
+   },
+   {
+    "w": "harvest",
+    "t": 41.76,
+    "m": true
+   },
+   {
+    "w": "kiss",
+    "t": 42.24,
+    "m": true
+   }
+  ],
+  "t": 39.84
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Three days of parley, guarded and grim",
+  "words": [
+   {
+    "w": "Three",
+    "t": 42.64,
+    "m": true
+   },
+   {
+    "w": "days",
+    "t": 42.88,
+    "m": true
+   },
+   {
+    "w": "of",
+    "t": 43.04,
+    "m": true
+   },
+   {
+    "w": "parley,",
+    "t": 43.2,
+    "m": true
+   },
+   {
+    "w": "guarded",
+    "t": 44.16,
+    "m": true
+   },
+   {
+    "w": "and",
+    "t": 44.64,
+    "m": true
+   },
+   {
+    "w": "grim",
+    "t": 44.72,
+    "m": true
+   }
+  ],
+  "t": 42.64
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Peace on a timer with the fuse cut slim",
+  "words": [
+   {
+    "w": "Peace",
+    "t": 45.52,
+    "m": true
+   },
+   {
+    "w": "on",
+    "t": 45.92,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 46.04,
+    "m": false
+   },
+   {
+    "w": "timer",
+    "t": 46.16,
+    "m": true
+   },
+   {
+    "w": "with",
+    "t": 46.64,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 46.8,
+    "m": true
+   },
+   {
+    "w": "fuse",
+    "t": 46.88,
+    "m": true
+   },
+   {
+    "w": "cut",
+    "t": 47.28,
+    "m": true
+   },
+   {
+    "w": "slim",
+    "t": 47.56,
+    "m": true
+   }
+  ],
+  "t": 45.52
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Fifty years later the ledger turned red",
+  "words": [
+   {
+    "w": "Fifty",
+    "t": 48.28,
+    "m": true
+   },
+   {
+    "w": "years",
+    "t": 48.68,
+    "m": true
+   },
+   {
+    "w": "later",
+    "t": 48.92,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 49.24,
+    "m": true
+   },
+   {
+    "w": "ledger",
+    "t": 49.4,
+    "m": true
+   },
+   {
+    "w": "turned",
+    "t": 49.88,
+    "m": true
+   },
+   {
+    "w": "red",
+    "t": 50.2,
+    "m": true
+   }
+  ],
+  "t": 48.28
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "But the postcard still hangs on the wall instead",
+  "words": [
+   {
+    "w": "But",
+    "t": 50.68,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 50.84,
+    "m": true
+   },
+   {
+    "w": "postcard",
+    "t": 51.0,
+    "m": true
+   },
+   {
+    "w": "still",
+    "t": 51.72,
+    "m": true
+   },
+   {
+    "w": "hangs",
+    "t": 51.96,
+    "m": true
+   },
+   {
+    "w": "on",
+    "t": 52.36,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 52.44,
+    "m": true
+   },
+   {
+    "w": "wall",
+    "t": 52.6,
+    "m": true
+   },
+   {
+    "w": "instead",
+    "t": 52.84,
+    "m": true
+   }
+  ],
+  "t": 50.68
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Sarah Josepha Hale needed a national glue",
+  "words": [
+   {
+    "w": "Sarah",
+    "t": 53.32,
+    "m": true
+   },
+   {
+    "w": "Josepha",
+    "t": 53.747,
+    "m": false
+   },
+   {
+    "w": "Hale",
+    "t": 54.173,
+    "m": false
+   },
+   {
+    "w": "needed",
+    "t": 54.6,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 54.8,
+    "m": false
+   },
+   {
+    "w": "national",
+    "t": 55.0,
+    "m": true
+   },
+   {
+    "w": "glue",
+    "t": 55.4,
+    "m": true
+   }
+  ],
+  "t": 53.32
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Eighteen sixty-three, Lincoln signed it through",
+  "words": [
+   {
+    "w": "Eighteen",
+    "t": 56.04,
+    "m": false
+   },
+   {
+    "w": "sixty-three,",
+    "t": 56.68,
+    "m": false
+   },
+   {
+    "w": "Lincoln",
+    "t": 57.32,
+    "m": true
+   },
+   {
+    "w": "signed",
+    "t": 57.8,
+    "m": true
+   },
+   {
+    "w": "it",
+    "t": 58.12,
+    "m": true
+   },
+   {
+    "w": "through",
+    "t": 58.28,
+    "m": true
+   }
+  ],
+  "t": 56.04
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "Civil War bleeding, needed a story to bind",
+  "words": [
+   {
+    "w": "Civil",
+    "t": 58.76,
+    "m": true
+   },
+   {
+    "w": "War",
+    "t": 59.08,
+    "m": true
+   },
+   {
+    "w": "bleeding,",
+    "t": 59.32,
+    "m": true
+   },
+   {
+    "w": "needed",
+    "t": 59.96,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 60.2,
+    "m": false
+   },
+   {
+    "w": "story",
+    "t": 60.44,
+    "m": true
+   },
+   {
+    "w": "to",
+    "t": 60.76,
+    "m": true
+   },
+   {
+    "w": "bind",
+    "t": 60.92,
+    "m": true
+   }
+  ],
+  "t": 58.76
+ },
+ {
+  "sec": "verse1",
+  "who": "M",
+  "text": "So they reached in the past and they built them a shrine",
+  "words": [
+   {
+    "w": "So",
+    "t": 61.48,
+    "m": true
+   },
+   {
+    "w": "they",
+    "t": 61.64,
+    "m": true
+   },
+   {
+    "w": "reached",
+    "t": 61.8,
+    "m": true
+   },
+   {
+    "w": "in",
+    "t": 62.12,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 62.28,
+    "m": true
+   },
+   {
+    "w": "past",
+    "t": 62.44,
+    "m": true
+   },
+   {
+    "w": "and",
+    "t": 62.8,
+    "m": true
+   },
+   {
+    "w": "they",
+    "t": 62.96,
+    "m": true
+   },
+   {
+    "w": "built",
+    "t": 63.12,
+    "m": true
+   },
+   {
+    "w": "them",
+    "t": 63.36,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 63.52,
+    "m": true
+   },
+   {
+    "w": "shrine",
+    "t": 63.68,
+    "m": true
+   }
+  ],
+  "t": 61.48
+ },
+ {
+  "sec": "hook1",
+  "who": "F",
+  "text": "Red hush, white lie",
+  "words": [
+   {
+    "w": "Red",
+    "t": 64.24,
+    "m": true
+   },
+   {
+    "w": "hush,",
+    "t": 64.48,
+    "m": true
+   },
+   {
+    "w": "white",
+    "t": 64.88,
+    "m": true
+   },
+   {
+    "w": "lie",
+    "t": 65.36,
+    "m": false
+   }
+  ],
+  "t": 64.24
+ },
+ {
+  "sec": "hook1",
+  "who": "M",
+  "text": "green in the hand",
+  "words": [
+   {
+    "w": "green",
+    "t": 65.84,
+    "m": true
+   },
+   {
+    "w": "in",
+    "t": 66.16,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 66.28,
+    "m": false
+   },
+   {
+    "w": "hand",
+    "t": 66.4,
+    "m": true
+   }
+  ],
+  "t": 65.84
+ },
+ {
+  "sec": "hook1",
+  "who": "F",
+  "text": "Gold on the statue",
+  "words": [
+   {
+    "w": "Gold",
+    "t": 67.12,
+    "m": true
+   },
+   {
+    "w": "on",
+    "t": 67.52,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 67.68,
+    "m": true
+   },
+   {
+    "w": "statue",
+    "t": 67.84,
+    "m": true
+   }
+  ],
+  "t": 67.12
+ },
+ {
+  "sec": "hook1",
+  "who": "M",
+  "text": "debt on the land",
+  "words": [
+   {
+    "w": "debt",
+    "t": 68.36,
+    "m": false
+   },
+   {
+    "w": "on",
+    "t": 68.88,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 68.96,
+    "m": true
+   },
+   {
+    "w": "land",
+    "t": 69.04,
+    "m": true
+   }
+  ],
+  "t": 68.36
+ },
+ {
+  "sec": "hook1",
+  "who": "F",
+  "text": "Say grace, pay price",
+  "words": [
+   {
+    "w": "Say",
+    "t": 69.6,
+    "m": true
+   },
+   {
+    "w": "grace,",
+    "t": 69.84,
+    "m": true
+   },
+   {
+    "w": "pay",
+    "t": 70.24,
+    "m": true
+   },
+   {
+    "w": "price",
+    "t": 70.56,
+    "m": true
+   }
+  ],
+  "t": 69.6
+ },
+ {
+  "sec": "hook1",
+  "who": "M",
+  "text": "pass the plate around",
+  "words": [
+   {
+    "w": "pass",
+    "t": 71.12,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 71.44,
+    "m": true
+   },
+   {
+    "w": "plate",
+    "t": 71.6,
+    "m": true
+   },
+   {
+    "w": "around",
+    "t": 71.92,
+    "m": true
+   }
+  ],
+  "t": 71.12
+ },
+ {
+  "sec": "hook1",
+  "who": "F",
+  "text": "Somebody's story",
+  "words": [
+   {
+    "w": "Somebody's",
+    "t": 72.64,
+    "m": true
+   },
+   {
+    "w": "story",
+    "t": 73.36,
+    "m": true
+   }
+  ],
+  "t": 72.64
+ },
+ {
+  "sec": "hook1",
+  "who": "M",
+  "text": "just sold you the ground",
+  "words": [
+   {
+    "w": "just",
+    "t": 74.16,
+    "m": true
+   },
+   {
+    "w": "sold",
+    "t": 74.4,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 74.88,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 74.933,
+    "m": false
+   },
+   {
+    "w": "ground",
+    "t": 74.987,
+    "m": false
+   }
+  ],
+  "t": 74.16
+ },
+ {
+  "sec": "tag",
+  "who": "M",
+  "text": "\u2014the ground",
+  "words": [
+   {
+    "w": "the",
+    "t": 75.04,
+    "m": true
+   },
+   {
+    "w": "ground",
+    "t": 75.2,
+    "m": true
+   }
+  ],
+  "t": 75.04
+ },
+ {
+  "sec": "tag",
+  "who": "F",
+  "text": "white\u2026 white\u2026 white\u2026",
+  "words": [
+   {
+    "w": "white\u2026",
+    "t": 76.38,
+    "m": false
+   },
+   {
+    "w": "white\u2026",
+    "t": 77.56,
+    "m": true
+   },
+   {
+    "w": "white\u2026",
+    "t": 77.8,
+    "m": true
+   }
+  ],
+  "t": 76.38
+ },
+ {
+  "sec": "tag",
+  "who": "M",
+  "text": "\u2014just sold you the ground",
+  "words": [
+   {
+    "w": "just",
+    "t": 79.88,
+    "m": true
+   },
+   {
+    "w": "sold",
+    "t": 80.28,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 80.76,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 80.92,
+    "m": true
+   },
+   {
+    "w": "ground",
+    "t": 81.08,
+    "m": true
+   }
+  ],
+  "t": 79.88
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "Saint Nick was a bishop in Myra, no beard of snow",
+  "words": [
+   {
+    "w": "Saint",
+    "t": 85.96,
+    "m": true
+   },
+   {
+    "w": "Nick",
+    "t": 86.28,
+    "m": true
+   },
+   {
+    "w": "was",
+    "t": 86.6,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 86.76,
+    "m": true
+   },
+   {
+    "w": "bishop",
+    "t": 86.84,
+    "m": true
+   },
+   {
+    "w": "in",
+    "t": 87.24,
+    "m": true
+   },
+   {
+    "w": "Myra,",
+    "t": 87.4,
+    "m": true
+   },
+   {
+    "w": "no",
+    "t": 88.12,
+    "m": true
+   },
+   {
+    "w": "beard",
+    "t": 88.28,
+    "m": true
+   },
+   {
+    "w": "of",
+    "t": 88.6,
+    "m": true
+   },
+   {
+    "w": "snow",
+    "t": 88.76,
+    "m": true
+   }
+  ],
+  "t": 85.96
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "Gave his whole inheritance\u2014that's the man you should know",
+  "words": [
+   {
+    "w": "Gave",
+    "t": 89.24,
+    "m": true
+   },
+   {
+    "w": "his",
+    "t": 89.48,
+    "m": true
+   },
+   {
+    "w": "whole",
+    "t": 89.64,
+    "m": true
+   },
+   {
+    "w": "inheritance",
+    "t": 89.88,
+    "m": true
+   },
+   {
+    "w": "that's",
+    "t": 90.6,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 90.84,
+    "m": true
+   },
+   {
+    "w": "man",
+    "t": 91.0,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 91.24,
+    "m": true
+   },
+   {
+    "w": "should",
+    "t": 91.32,
+    "m": true
+   },
+   {
+    "w": "know",
+    "t": 91.48,
+    "m": true
+   }
+  ],
+  "t": 89.24
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "Dutch brought Sinterklaas across the ocean wide",
+  "words": [
+   {
+    "w": "Dutch",
+    "t": 91.96,
+    "m": true
+   },
+   {
+    "w": "brought",
+    "t": 92.2,
+    "m": true
+   },
+   {
+    "w": "Sinterklaas",
+    "t": 92.78,
+    "m": false
+   },
+   {
+    "w": "across",
+    "t": 93.36,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 93.68,
+    "m": true
+   },
+   {
+    "w": "ocean",
+    "t": 93.76,
+    "m": true
+   },
+   {
+    "w": "wide",
+    "t": 94.16,
+    "m": true
+   }
+  ],
+  "t": 91.96
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "Irving gave him a pipe, Moore gave him a ride",
+  "words": [
+   {
+    "w": "Irving",
+    "t": 94.64,
+    "m": true
+   },
+   {
+    "w": "gave",
+    "t": 95.12,
+    "m": true
+   },
+   {
+    "w": "him",
+    "t": 95.28,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 95.44,
+    "m": true
+   },
+   {
+    "w": "pipe,",
+    "t": 95.52,
+    "m": true
+   },
+   {
+    "w": "Moore",
+    "t": 96.0,
+    "m": true
+   },
+   {
+    "w": "gave",
+    "t": 96.4,
+    "m": true
+   },
+   {
+    "w": "him",
+    "t": 96.56,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 96.72,
+    "m": true
+   },
+   {
+    "w": "ride",
+    "t": 96.88,
+    "m": true
+   }
+  ],
+  "t": 94.64
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "Then Coca-Cola in the thirties, Sundblom's brush went red",
+  "words": [
+   {
+    "w": "Then",
+    "t": 97.16,
+    "m": false
+   },
+   {
+    "w": "Coca-Cola",
+    "t": 97.44,
+    "m": true
+   },
+   {
+    "w": "in",
+    "t": 97.84,
+    "m": false
+   },
+   {
+    "w": "the",
+    "t": 98.24,
+    "m": true
+   },
+   {
+    "w": "thirties,",
+    "t": 98.64,
+    "m": false
+   },
+   {
+    "w": "Sundblom's",
+    "t": 99.04,
+    "m": true
+   },
+   {
+    "w": "brush",
+    "t": 99.44,
+    "m": true
+   },
+   {
+    "w": "went",
+    "t": 99.68,
+    "m": false
+   },
+   {
+    "w": "red",
+    "t": 99.92,
+    "m": true
+   }
+  ],
+  "t": 97.16
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "Now the suit's a billboard and the sleigh's a brand instead",
+  "words": [
+   {
+    "w": "Now",
+    "t": 100.16,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 100.32,
+    "m": true
+   },
+   {
+    "w": "suit's",
+    "t": 100.4,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 100.64,
+    "m": false
+   },
+   {
+    "w": "billboard",
+    "t": 100.88,
+    "m": true
+   },
+   {
+    "w": "and",
+    "t": 101.36,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 101.52,
+    "m": true
+   },
+   {
+    "w": "sleigh's",
+    "t": 101.8,
+    "m": false
+   },
+   {
+    "w": "a",
+    "t": 102.08,
+    "m": true
+   },
+   {
+    "w": "brand",
+    "t": 102.16,
+    "m": true
+   },
+   {
+    "w": "instead",
+    "t": 102.48,
+    "m": true
+   }
+  ],
+  "t": 100.16
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "Tooth Fairy's a Chicago hint, nineteen-oh-eight",
+  "words": [
+   {
+    "w": "Tooth",
+    "t": 102.8,
+    "m": false
+   },
+   {
+    "w": "Fairy's",
+    "t": 103.12,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 103.4,
+    "m": false
+   },
+   {
+    "w": "Chicago",
+    "t": 103.68,
+    "m": true
+   },
+   {
+    "w": "hint,",
+    "t": 104.24,
+    "m": true
+   },
+   {
+    "w": "nineteen-oh-eight",
+    "t": 105.0,
+    "m": false
+   }
+  ],
+  "t": 102.8
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "A mouse and a fairy and a quarter on the plate",
+  "words": [
+   {
+    "w": "A",
+    "t": 105.76,
+    "m": true
+   },
+   {
+    "w": "mouse",
+    "t": 105.84,
+    "m": true
+   },
+   {
+    "w": "and",
+    "t": 106.24,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 106.4,
+    "m": true
+   },
+   {
+    "w": "fairy",
+    "t": 106.56,
+    "m": true
+   },
+   {
+    "w": "and",
+    "t": 106.96,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 107.12,
+    "m": true
+   },
+   {
+    "w": "quarter",
+    "t": 107.2,
+    "m": true
+   },
+   {
+    "w": "on",
+    "t": 107.64,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 107.72,
+    "m": true
+   },
+   {
+    "w": "plate",
+    "t": 108.0,
+    "m": false
+   }
+  ],
+  "t": 105.76
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "Disney made her gentle, made her safe for the screen",
+  "words": [
+   {
+    "w": "Disney",
+    "t": 108.28,
+    "m": true
+   },
+   {
+    "w": "made",
+    "t": 108.68,
+    "m": true
+   },
+   {
+    "w": "her",
+    "t": 108.8,
+    "m": false
+   },
+   {
+    "w": "gentle,",
+    "t": 108.92,
+    "m": true
+   },
+   {
+    "w": "made",
+    "t": 109.64,
+    "m": true
+   },
+   {
+    "w": "her",
+    "t": 109.76,
+    "m": false
+   },
+   {
+    "w": "safe",
+    "t": 109.88,
+    "m": true
+   },
+   {
+    "w": "for",
+    "t": 110.2,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 110.36,
+    "m": true
+   },
+   {
+    "w": "screen",
+    "t": 110.44,
+    "m": true
+   }
+  ],
+  "t": 108.28
+ },
+ {
+  "sec": "verse2",
+  "who": "M",
+  "text": "Now every lost molar's a commercial machine",
+  "words": [
+   {
+    "w": "Now",
+    "t": 110.76,
+    "m": false
+   },
+   {
+    "w": "every",
+    "t": 111.08,
+    "m": false
+   },
+   {
+    "w": "lost",
+    "t": 111.4,
+    "m": true
+   },
+   {
+    "w": "molar's",
+    "t": 111.64,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 112.36,
+    "m": true
+   },
+   {
+    "w": "commercial",
+    "t": 112.52,
+    "m": true
+   },
+   {
+    "w": "machine",
+    "t": 113.0,
+    "m": true
+   }
+  ],
+  "t": 110.76
+ },
+ {
+  "sec": "hook2",
+  "who": "F",
+  "text": "Red hush, white lie",
+  "words": [
+   {
+    "w": "Red",
+    "t": 113.72,
+    "m": true
+   },
+   {
+    "w": "hush,",
+    "t": 113.96,
+    "m": true
+   },
+   {
+    "w": "white",
+    "t": 114.44,
+    "m": true
+   },
+   {
+    "w": "lie",
+    "t": 114.92,
+    "m": false
+   }
+  ],
+  "t": 113.72
+ },
+ {
+  "sec": "hook2",
+  "who": "M",
+  "text": "green in the hand",
+  "words": [
+   {
+    "w": "green",
+    "t": 115.4,
+    "m": true
+   },
+   {
+    "w": "in",
+    "t": 115.64,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 115.8,
+    "m": true
+   },
+   {
+    "w": "hand",
+    "t": 115.96,
+    "m": true
+   }
+  ],
+  "t": 115.4
+ },
+ {
+  "sec": "hook2",
+  "who": "F",
+  "text": "Gold on the statue",
+  "words": [
+   {
+    "w": "Gold",
+    "t": 116.6,
+    "m": true
+   },
+   {
+    "w": "on",
+    "t": 117.08,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 117.32,
+    "m": true
+   },
+   {
+    "w": "statue",
+    "t": 117.48,
+    "m": true
+   }
+  ],
+  "t": 116.6
+ },
+ {
+  "sec": "hook2",
+  "who": "M",
+  "text": "debt on the land",
+  "words": [
+   {
+    "w": "debt",
+    "t": 117.96,
+    "m": false
+   },
+   {
+    "w": "on",
+    "t": 118.44,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 118.52,
+    "m": true
+   },
+   {
+    "w": "land",
+    "t": 118.6,
+    "m": true
+   }
+  ],
+  "t": 117.96
+ },
+ {
+  "sec": "hook2",
+  "who": "F",
+  "text": "Say grace, pay price",
+  "words": [
+   {
+    "w": "Say",
+    "t": 119.04,
+    "m": false
+   },
+   {
+    "w": "grace,",
+    "t": 119.48,
+    "m": true
+   },
+   {
+    "w": "pay",
+    "t": 119.88,
+    "m": true
+   },
+   {
+    "w": "price",
+    "t": 120.2,
+    "m": true
+   }
+  ],
+  "t": 119.04
+ },
+ {
+  "sec": "hook2",
+  "who": "M",
+  "text": "pass the plate around",
+  "words": [
+   {
+    "w": "pass",
+    "t": 120.616,
+    "m": false
+   },
+   {
+    "w": "the",
+    "t": 121.032,
+    "m": false
+   },
+   {
+    "w": "plate",
+    "t": 121.448,
+    "m": false
+   },
+   {
+    "w": "around",
+    "t": 121.864,
+    "m": false
+   }
+  ],
+  "t": 120.616
+ },
+ {
+  "sec": "hook2",
+  "who": "F",
+  "text": "Somebody's story",
+  "words": [
+   {
+    "w": "Somebody's",
+    "t": 122.28,
+    "m": true
+   },
+   {
+    "w": "story",
+    "t": 123.04,
+    "m": true
+   }
+  ],
+  "t": 122.28
+ },
+ {
+  "sec": "hook2",
+  "who": "M",
+  "text": "just sold you the ground",
+  "words": [
+   {
+    "w": "just",
+    "t": 123.76,
+    "m": true
+   },
+   {
+    "w": "sold",
+    "t": 124.0,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 124.4,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 124.56,
+    "m": true
+   },
+   {
+    "w": "ground",
+    "t": 124.72,
+    "m": true
+   }
+  ],
+  "t": 123.76
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Columbus got a day, then the day got renamed",
+  "words": [
+   {
+    "w": "Columbus",
+    "t": 126.8,
+    "m": true
+   },
+   {
+    "w": "got",
+    "t": 127.36,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 127.52,
+    "m": true
+   },
+   {
+    "w": "day,",
+    "t": 127.68,
+    "m": true
+   },
+   {
+    "w": "then",
+    "t": 127.96,
+    "m": false
+   },
+   {
+    "w": "the",
+    "t": 128.24,
+    "m": true
+   },
+   {
+    "w": "day",
+    "t": 128.4,
+    "m": true
+   },
+   {
+    "w": "got",
+    "t": 128.56,
+    "m": true
+   },
+   {
+    "w": "renamed",
+    "t": 128.8,
+    "m": true
+   }
+  ],
+  "t": 126.8
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Indigenous Peoples'\u2014but the ledger's the same",
+  "words": [
+   {
+    "w": "Indigenous",
+    "t": 129.6,
+    "m": true
+   },
+   {
+    "w": "Peoples'",
+    "t": 130.24,
+    "m": true
+   },
+   {
+    "w": "but",
+    "t": 130.72,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 130.88,
+    "m": true
+   },
+   {
+    "w": "ledger's",
+    "t": 130.96,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 131.52,
+    "m": true
+   },
+   {
+    "w": "same",
+    "t": 131.68,
+    "m": true
+   }
+  ],
+  "t": 129.6
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Samhain had a veil where the harvest turned thin",
+  "words": [
+   {
+    "w": "Samhain",
+    "t": 132.4,
+    "m": true
+   },
+   {
+    "w": "had",
+    "t": 132.88,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 133.04,
+    "m": true
+   },
+   {
+    "w": "veil",
+    "t": 133.28,
+    "m": false
+   },
+   {
+    "w": "where",
+    "t": 133.52,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 133.68,
+    "m": true
+   },
+   {
+    "w": "harvest",
+    "t": 133.76,
+    "m": true
+   },
+   {
+    "w": "turned",
+    "t": 134.24,
+    "m": true
+   },
+   {
+    "w": "thin",
+    "t": 134.48,
+    "m": true
+   }
+  ],
+  "t": 132.4
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Now it's candy and plastic and a costume you're in",
+  "words": [
+   {
+    "w": "Now",
+    "t": 134.72,
+    "m": false
+   },
+   {
+    "w": "it's",
+    "t": 134.96,
+    "m": false
+   },
+   {
+    "w": "candy",
+    "t": 135.2,
+    "m": true
+   },
+   {
+    "w": "and",
+    "t": 135.68,
+    "m": true
+   },
+   {
+    "w": "plastic",
+    "t": 135.92,
+    "m": true
+   },
+   {
+    "w": "and",
+    "t": 136.88,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 137.04,
+    "m": false
+   },
+   {
+    "w": "costume",
+    "t": 137.2,
+    "m": true
+   },
+   {
+    "w": "you're",
+    "t": 137.72,
+    "m": true
+   },
+   {
+    "w": "in",
+    "t": 137.96,
+    "m": true
+   }
+  ],
+  "t": 134.72
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Lupercalia underneath the lace",
+  "words": [
+   {
+    "w": "Lupercalia",
+    "t": 138.64,
+    "m": false
+   },
+   {
+    "w": "underneath",
+    "t": 139.32,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 139.72,
+    "m": true
+   },
+   {
+    "w": "lace",
+    "t": 139.8,
+    "m": true
+   }
+  ],
+  "t": 138.64
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Easter bunny's a pagan in a Christian face",
+  "words": [
+   {
+    "w": "Easter",
+    "t": 140.28,
+    "m": true
+   },
+   {
+    "w": "bunny's",
+    "t": 140.6,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 140.88,
+    "m": false
+   },
+   {
+    "w": "pagan",
+    "t": 141.16,
+    "m": true
+   },
+   {
+    "w": "in",
+    "t": 141.64,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 141.8,
+    "m": false
+   },
+   {
+    "w": "Christian",
+    "t": 141.96,
+    "m": true
+   },
+   {
+    "w": "face",
+    "t": 142.44,
+    "m": true
+   }
+  ],
+  "t": 140.28
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Every holiday's a palimpsest\u2014scrape it and write",
+  "words": [
+   {
+    "w": "Every",
+    "t": 143.08,
+    "m": true
+   },
+   {
+    "w": "holiday's",
+    "t": 143.32,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 143.88,
+    "m": true
+   },
+   {
+    "w": "palimpsest",
+    "t": 143.96,
+    "m": true
+   },
+   {
+    "w": "scrape",
+    "t": 144.68,
+    "m": true
+   },
+   {
+    "w": "it",
+    "t": 144.92,
+    "m": false
+   },
+   {
+    "w": "and",
+    "t": 145.16,
+    "m": true
+   },
+   {
+    "w": "write",
+    "t": 145.32,
+    "m": true
+   }
+  ],
+  "t": 143.08
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Somebody's profit dressed up as the light",
+  "words": [
+   {
+    "w": "Somebody's",
+    "t": 146.2,
+    "m": true
+   },
+   {
+    "w": "profit",
+    "t": 146.76,
+    "m": true
+   },
+   {
+    "w": "dressed",
+    "t": 147.32,
+    "m": true
+   },
+   {
+    "w": "up",
+    "t": 147.64,
+    "m": true
+   },
+   {
+    "w": "as",
+    "t": 147.8,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 147.96,
+    "m": true
+   },
+   {
+    "w": "light",
+    "t": 148.12,
+    "m": true
+   }
+  ],
+  "t": 146.2
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Ask who set the table, ask who wrote the prayer",
+  "words": [
+   {
+    "w": "Ask",
+    "t": 148.6,
+    "m": true
+   },
+   {
+    "w": "who",
+    "t": 149.0,
+    "m": true
+   },
+   {
+    "w": "set",
+    "t": 149.24,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 149.4,
+    "m": true
+   },
+   {
+    "w": "table,",
+    "t": 149.56,
+    "m": true
+   },
+   {
+    "w": "ask",
+    "t": 149.96,
+    "m": true
+   },
+   {
+    "w": "who",
+    "t": 150.36,
+    "m": true
+   },
+   {
+    "w": "wrote",
+    "t": 150.6,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 150.76,
+    "m": true
+   },
+   {
+    "w": "prayer",
+    "t": 150.84,
+    "m": true
+   }
+  ],
+  "t": 148.6
+ },
+ {
+  "sec": "verse3",
+  "who": "M",
+  "text": "Ask who owns the glow when you're grateful in the chair",
+  "words": [
+   {
+    "w": "Ask",
+    "t": 151.4,
+    "m": true
+   },
+   {
+    "w": "who",
+    "t": 151.72,
+    "m": true
+   },
+   {
+    "w": "owns",
+    "t": 151.88,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 152.12,
+    "m": true
+   },
+   {
+    "w": "glow",
+    "t": 152.2,
+    "m": true
+   },
+   {
+    "w": "when",
+    "t": 152.46,
+    "m": false
+   },
+   {
+    "w": "you're",
+    "t": 152.72,
+    "m": true
+   },
+   {
+    "w": "grateful",
+    "t": 152.96,
+    "m": true
+   },
+   {
+    "w": "in",
+    "t": 153.36,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 153.44,
+    "m": true
+   },
+   {
+    "w": "chair",
+    "t": 153.6,
+    "m": true
+   }
+  ],
+  "t": 151.4
+ },
+ {
+  "sec": "bridge",
+  "who": "M",
+  "text": "Now I'm not here to ruin your dinner",
+  "words": [
+   {
+    "w": "Now",
+    "t": 154.08,
+    "m": true
+   },
+   {
+    "w": "I'm",
+    "t": 154.32,
+    "m": true
+   },
+   {
+    "w": "not",
+    "t": 154.48,
+    "m": true
+   },
+   {
+    "w": "here",
+    "t": 154.64,
+    "m": true
+   },
+   {
+    "w": "to",
+    "t": 154.8,
+    "m": true
+   },
+   {
+    "w": "ruin",
+    "t": 154.88,
+    "m": true
+   },
+   {
+    "w": "your",
+    "t": 155.28,
+    "m": true
+   },
+   {
+    "w": "dinner",
+    "t": 155.44,
+    "m": true
+   }
+  ],
+  "t": 154.08
+ },
+ {
+  "sec": "bridge",
+  "who": "M",
+  "text": "I'm here to ask who catered the spread",
+  "words": [
+   {
+    "w": "I'm",
+    "t": 155.92,
+    "m": true
+   },
+   {
+    "w": "here",
+    "t": 156.08,
+    "m": true
+   },
+   {
+    "w": "to",
+    "t": 156.24,
+    "m": true
+   },
+   {
+    "w": "ask",
+    "t": 156.32,
+    "m": true
+   },
+   {
+    "w": "who",
+    "t": 156.56,
+    "m": true
+   },
+   {
+    "w": "catered",
+    "t": 156.72,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 157.12,
+    "m": true
+   },
+   {
+    "w": "spread",
+    "t": 157.28,
+    "m": true
+   }
+  ],
+  "t": 155.92
+ },
+ {
+  "sec": "bridge",
+  "who": "M",
+  "text": "Who wrote the menu, who set the price",
+  "words": [
+   {
+    "w": "Who",
+    "t": 157.68,
+    "m": true
+   },
+   {
+    "w": "wrote",
+    "t": 157.84,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 158.0,
+    "m": true
+   },
+   {
+    "w": "menu,",
+    "t": 158.16,
+    "m": true
+   },
+   {
+    "w": "who",
+    "t": 158.64,
+    "m": true
+   },
+   {
+    "w": "set",
+    "t": 158.88,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 159.04,
+    "m": true
+   },
+   {
+    "w": "price",
+    "t": 159.12,
+    "m": true
+   }
+  ],
+  "t": 157.68
+ },
+ {
+  "sec": "bridge",
+  "who": "M",
+  "text": "And who got fed",
+  "words": [
+   {
+    "w": "And",
+    "t": 159.44,
+    "m": true
+   },
+   {
+    "w": "who",
+    "t": 159.6,
+    "m": true
+   },
+   {
+    "w": "got",
+    "t": 159.76,
+    "m": true
+   },
+   {
+    "w": "fed",
+    "t": 159.92,
+    "m": true
+   }
+  ],
+  "t": 159.44
+ },
+ {
+  "sec": "bridge",
+  "who": "M",
+  "text": "'Cause gratitude without context is a debt you don't remember",
+  "words": [
+   {
+    "w": "'Cause",
+    "t": 160.4,
+    "m": true
+   },
+   {
+    "w": "gratitude",
+    "t": 160.64,
+    "m": true
+   },
+   {
+    "w": "without",
+    "t": 161.2,
+    "m": true
+   },
+   {
+    "w": "context",
+    "t": 161.6,
+    "m": true
+   },
+   {
+    "w": "is",
+    "t": 162.32,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 162.48,
+    "m": true
+   },
+   {
+    "w": "debt",
+    "t": 162.64,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 162.96,
+    "m": true
+   },
+   {
+    "w": "don't",
+    "t": 163.12,
+    "m": true
+   },
+   {
+    "w": "remember",
+    "t": 163.36,
+    "m": true
+   }
+  ],
+  "t": 160.4
+ },
+ {
+  "sec": "bridge",
+  "who": "M",
+  "text": "And a myth without a mirror is a fire without an ember",
+  "words": [
+   {
+    "w": "And",
+    "t": 164.4,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 164.52,
+    "m": false
+   },
+   {
+    "w": "myth",
+    "t": 164.64,
+    "m": true
+   },
+   {
+    "w": "without",
+    "t": 165.04,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 165.36,
+    "m": true
+   },
+   {
+    "w": "mirror",
+    "t": 166.16,
+    "m": false
+   },
+   {
+    "w": "is",
+    "t": 166.96,
+    "m": true
+   },
+   {
+    "w": "a",
+    "t": 167.12,
+    "m": true
+   },
+   {
+    "w": "fire",
+    "t": 167.36,
+    "m": true
+   },
+   {
+    "w": "without",
+    "t": 167.8,
+    "m": true
+   },
+   {
+    "w": "an",
+    "t": 168.12,
+    "m": true
+   },
+   {
+    "w": "ember",
+    "t": 168.28,
+    "m": true
+   }
+  ],
+  "t": 164.4
+ },
+ {
+  "sec": "final",
+  "who": "F",
+  "text": "Red hush, white lie\u2014now you know the cost",
+  "words": [
+   {
+    "w": "Red",
+    "t": 169.64,
+    "m": false
+   },
+   {
+    "w": "hush,",
+    "t": 171.0,
+    "m": true
+   },
+   {
+    "w": "white",
+    "t": 171.4,
+    "m": true
+   },
+   {
+    "w": "lie",
+    "t": 171.92,
+    "m": false
+   },
+   {
+    "w": "now",
+    "t": 172.44,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 172.68,
+    "m": true
+   },
+   {
+    "w": "know",
+    "t": 172.76,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 172.92,
+    "m": true
+   },
+   {
+    "w": "cost",
+    "t": 173.32,
+    "m": false
+   }
+  ],
+  "t": 169.64
+ },
+ {
+  "sec": "final",
+  "who": "M",
+  "text": "Now you count the lost",
+  "words": [
+   {
+    "w": "Now",
+    "t": 173.72,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 173.96,
+    "m": true
+   },
+   {
+    "w": "count",
+    "t": 174.12,
+    "m": false
+   },
+   {
+    "w": "the",
+    "t": 174.28,
+    "m": true
+   },
+   {
+    "w": "lost",
+    "t": 174.76,
+    "m": false
+   }
+  ],
+  "t": 173.72
+ },
+ {
+  "sec": "final",
+  "who": "F",
+  "text": "Gold on the statue\u2014now you own the ground",
+  "words": [
+   {
+    "w": "Gold",
+    "t": 175.24,
+    "m": true
+   },
+   {
+    "w": "on",
+    "t": 175.56,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 175.72,
+    "m": true
+   },
+   {
+    "w": "statue",
+    "t": 175.8,
+    "m": true
+   },
+   {
+    "w": "now",
+    "t": 176.52,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 176.76,
+    "m": true
+   },
+   {
+    "w": "own",
+    "t": 177.0,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 177.24,
+    "m": true
+   },
+   {
+    "w": "ground",
+    "t": 177.4,
+    "m": true
+   }
+  ],
+  "t": 175.24
+ },
+ {
+  "sec": "final",
+  "who": "M",
+  "text": "Now you own the ground",
+  "words": [
+   {
+    "w": "Now",
+    "t": 177.96,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 178.12,
+    "m": true
+   },
+   {
+    "w": "own",
+    "t": 178.36,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 178.52,
+    "m": true
+   },
+   {
+    "w": "ground",
+    "t": 178.6,
+    "m": true
+   }
+  ],
+  "t": 177.96
+ },
+ {
+  "sec": "final",
+  "who": "F",
+  "text": "Say grace, pay price\u2014pass the plate around",
+  "words": [
+   {
+    "w": "Say",
+    "t": 179.24,
+    "m": true
+   },
+   {
+    "w": "grace,",
+    "t": 179.64,
+    "m": true
+   },
+   {
+    "w": "pay",
+    "t": 179.983,
+    "m": false
+   },
+   {
+    "w": "price",
+    "t": 180.326,
+    "m": false
+   },
+   {
+    "w": "pass",
+    "t": 180.669,
+    "m": false
+   },
+   {
+    "w": "the",
+    "t": 181.011,
+    "m": false
+   },
+   {
+    "w": "plate",
+    "t": 181.354,
+    "m": false
+   },
+   {
+    "w": "around",
+    "t": 181.697,
+    "m": false
+   }
+  ],
+  "t": 179.24
+ },
+ {
+  "sec": "final",
+  "who": "M",
+  "text": "Pass the plate around",
+  "words": [
+   {
+    "w": "Pass",
+    "t": 182.04,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 182.28,
+    "m": true
+   },
+   {
+    "w": "plate",
+    "t": 182.44,
+    "m": true
+   },
+   {
+    "w": "around",
+    "t": 182.88,
+    "m": true
+   }
+  ],
+  "t": 182.04
+ },
+ {
+  "sec": "final",
+  "who": "F",
+  "text": "Somebody's story\u2014now you wrote it down",
+  "words": [
+   {
+    "w": "Somebody's",
+    "t": 184.08,
+    "m": true
+   },
+   {
+    "w": "story",
+    "t": 184.64,
+    "m": true
+   },
+   {
+    "w": "now",
+    "t": 185.28,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 185.52,
+    "m": true
+   },
+   {
+    "w": "wrote",
+    "t": 185.68,
+    "m": true
+   },
+   {
+    "w": "it",
+    "t": 186.08,
+    "m": true
+   },
+   {
+    "w": "down",
+    "t": 186.24,
+    "m": true
+   }
+  ],
+  "t": 184.08
+ },
+ {
+  "sec": "final",
+  "who": "M",
+  "text": "Wrote it down, wrote it down",
+  "words": [
+   {
+    "w": "Wrote",
+    "t": 188.56,
+    "m": true
+   },
+   {
+    "w": "it",
+    "t": 188.88,
+    "m": true
+   },
+   {
+    "w": "down,",
+    "t": 189.04,
+    "m": true
+   },
+   {
+    "w": "wrote",
+    "t": 189.92,
+    "m": true
+   },
+   {
+    "w": "it",
+    "t": 190.16,
+    "m": true
+   },
+   {
+    "w": "down",
+    "t": 190.32,
+    "m": true
+   }
+  ],
+  "t": 188.56
+ },
+ {
+  "sec": "outro",
+  "who": "S",
+  "text": "\u2026and the children gather 'round the table\u2026",
+  "words": [
+   {
+    "w": "\u2026and",
+    "t": 192.0,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 192.24,
+    "m": true
+   },
+   {
+    "w": "children",
+    "t": 192.4,
+    "m": true
+   },
+   {
+    "w": "gather",
+    "t": 193.28,
+    "m": true
+   },
+   {
+    "w": "'round",
+    "t": 193.84,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 194.16,
+    "m": true
+   },
+   {
+    "w": "table\u2026",
+    "t": 194.4,
+    "m": true
+   }
+  ],
+  "t": 192.0
+ },
+ {
+  "sec": "outro",
+  "who": "F",
+  "text": "But who set the table\u2026 and who wrote the prayer\u2026",
+  "words": [
+   {
+    "w": "But",
+    "t": 198.92,
+    "m": true
+   },
+   {
+    "w": "who",
+    "t": 199.16,
+    "m": true
+   },
+   {
+    "w": "set",
+    "t": 199.48,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 199.8,
+    "m": true
+   },
+   {
+    "w": "table\u2026",
+    "t": 200.04,
+    "m": true
+   },
+   {
+    "w": "and",
+    "t": 203.8,
+    "m": true
+   },
+   {
+    "w": "who",
+    "t": 203.96,
+    "m": true
+   },
+   {
+    "w": "wrote",
+    "t": 204.28,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 204.68,
+    "m": true
+   },
+   {
+    "w": "prayer\u2026",
+    "t": 204.84,
+    "m": true
+   }
+  ],
+  "t": 198.92
+ },
+ {
+  "sec": "outro",
+  "who": "M",
+  "text": "The truth is still standing\u2026 if you look up from your chair\u2026",
+  "words": [
+   {
+    "w": "The",
+    "t": 208.84,
+    "m": true
+   },
+   {
+    "w": "truth",
+    "t": 209.08,
+    "m": true
+   },
+   {
+    "w": "is",
+    "t": 209.56,
+    "m": true
+   },
+   {
+    "w": "still",
+    "t": 209.88,
+    "m": true
+   },
+   {
+    "w": "standing\u2026",
+    "t": 210.2,
+    "m": true
+   },
+   {
+    "w": "if",
+    "t": 214.4,
+    "m": true
+   },
+   {
+    "w": "you",
+    "t": 214.64,
+    "m": true
+   },
+   {
+    "w": "look",
+    "t": 214.88,
+    "m": true
+   },
+   {
+    "w": "up",
+    "t": 215.2,
+    "m": true
+   },
+   {
+    "w": "from",
+    "t": 215.84,
+    "m": true
+   },
+   {
+    "w": "your",
+    "t": 216.16,
+    "m": true
+   },
+   {
+    "w": "chair\u2026",
+    "t": 216.48,
+    "m": true
+   }
+  ],
+  "t": 208.84
+ },
+ {
+  "sec": "outro",
+  "who": "S",
+  "text": "\u2026and the children gather 'round the table\u2026",
+  "words": [
+   {
+    "w": "\u2026and",
+    "t": 216.86,
+    "m": false
+   },
+   {
+    "w": "the",
+    "t": 217.24,
+    "m": false
+   },
+   {
+    "w": "children",
+    "t": 217.62,
+    "m": false
+   },
+   {
+    "w": "gather",
+    "t": 218.0,
+    "m": false
+   },
+   {
+    "w": "'round",
+    "t": 218.38,
+    "m": false
+   },
+   {
+    "w": "the",
+    "t": 218.76,
+    "m": false
+   },
+   {
+    "w": "table\u2026",
+    "t": 219.14,
+    "m": false
+   }
+  ],
+  "t": 216.86
+ },
+ {
+  "sec": "outro",
+  "who": "S",
+  "text": "\u2026and the children gather 'round the table\u2026",
+  "words": [
+   {
+    "w": "\u2026and",
+    "t": 219.52,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 219.68,
+    "m": true
+   },
+   {
+    "w": "children",
+    "t": 219.84,
+    "m": true
+   },
+   {
+    "w": "gather",
+    "t": 223.48,
+    "m": false
+   },
+   {
+    "w": "'round",
+    "t": 227.12,
+    "m": true
+   },
+   {
+    "w": "the",
+    "t": 227.64,
+    "m": true
+   },
+   {
+    "w": "table\u2026",
+    "t": 227.88,
+    "m": true
+   }
+  ],
+  "t": 219.52
+ }
+]
