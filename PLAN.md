@@ -66,6 +66,6 @@ Token rules: the Director never reads scene code; agents get exact paths; warm a
 
 ## 7. Open questions for the owner
 
-1. **Format and runtime:** full song in 16:9 (recommended), or a shorter vertical cut? (asked in the project thread)
+1. ~~Format and runtime~~ — decided 2026-12-01: full song, 16:9, YouTube.
 2. **Suno plan:** was the song made on a paid Suno plan? A free-plan song cannot be used commercially. Needed to close the rights item.
 3. **Deadline:** any date this must be live by?

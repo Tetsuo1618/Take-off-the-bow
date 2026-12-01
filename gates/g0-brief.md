@@ -5,6 +5,6 @@
   - [x] Brief complete (song, runtime, method)
   - [x] Budget cap written ($0, no paid generation)
   - [ ] Every rights item answered — item 1 blocked on Suno plan
-  - [ ] Format/platform confirmed by owner
+  - [x] Format/platform confirmed by owner (full song, 16:9 YouTube)
 - [x] timeline.md and revision-log.md updated in this PR
 - [ ] Tag created after merge: take-the-bow-off-g0

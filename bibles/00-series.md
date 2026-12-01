@@ -7,8 +7,8 @@
 | Song | "Take the Bow Off" — echosreflection, made with Suno, 232.34 s (3:52), 92 BPM (stated in lyric sheet; to be measured at G1) |
 | Song file | project file `uploads/hearth/ced29776-…` (MP3, 64 kbps, 48 kHz). Not in git (rule 6). |
 | Runtime | equals song runtime, 232.34 s |
-| Aspect ratio | 16:9, 1920×1080, 30 fps (pending owner confirmation) |
-| Platform | YouTube (pending owner confirmation) |
+| Aspect ratio | 16:9, 1920×1080, 30 fps (confirmed by owner 2026-12-01) |
+| Platform | YouTube (confirmed by owner 2026-12-01) |
 | Method | code-drawn 2D animation (animation-studio engine), owner's own audio track |
 | Paid-generation budget cap | **$0** — no paid generation is used |
 | Deadline | TBD (owner) |
