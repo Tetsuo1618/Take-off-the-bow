@@ -1,10 +1,10 @@
 # Series Bible — Take the Bow Off
 
-**Version:** v0.1 DRAFT (locks at G1)
+**Version:** v1.0 LOCKED (2026-12-01)
 
 | Field | Value |
 |---|---|
-| Song | "Take the Bow Off" — echosreflection, made with Suno, 232.34 s (3:52), 92 BPM (stated in lyric sheet; to be measured at G1) |
+| Song | "Take the Bow Off" — echosreflection, made with Suno, 232.34 s (3:52), 92 BPM stated; measured 87.6 BPM, see 04-lyric-audio |
 | Song file | project file `uploads/hearth/ced29776-…` (MP3, 64 kbps, 48 kHz). Not in git (rule 6). |
 | Runtime | equals song runtime, 232.34 s |
 | Aspect ratio | 16:9, 1920×1080, 30 fps (confirmed by owner 2026-12-01) |

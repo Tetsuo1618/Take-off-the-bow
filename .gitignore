@@ -1,0 +1,4 @@
+film/out/
+film/assets/*.mp3
+film/assets/*.m4a
+film/assets/*.wav
