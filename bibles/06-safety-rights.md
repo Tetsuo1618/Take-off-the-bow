@@ -4,7 +4,7 @@
 
 | # | Item | Answer | Source / status |
 |---|---|---|---|
-| 1 | Audio rights | Owner's own song, generated with Suno | ID3 comment "made with suno". **BLOCKED until owner confirms a paid Suno plan** (free-plan songs are non-commercial). |
+| 1 | Audio rights | Owner's own song, generated with Suno on a paid plan | ID3 comment "made with suno"; owner confirmed paid plan 2026-12-01 |
 | 2 | Lyrics | Owner's own | ID3 `lyrics-eng` tag of the song file |
 | 3 | Likeness of real people | None drawn | Series Bible rule 2: real figures shown only by hands, documents, objects |
 | 4 | Public figures in imagery | None | as above |

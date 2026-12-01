@@ -1,5 +1,5 @@
 ## Gate G1: Bibles locked
-- [ ] Entry condition met: tag take-the-bow-off-g0 (waits on Suno plan answer)
+- [ ] Entry condition met: G0 exit complete; tag take-the-bow-off-g0 after merge
 - [x] 00, 01, 02, 03, 05 at v1.0 LOCKED
 - [ ] 04 lyric-audio LOCKED: tempo, downbeat, silences measured; Verse 2 / Hook 2 / Verse 3 starts and caption word times still TBD
 - [x] Film project scaffolded in `film/` (animation-studio, lyric-video starter), beats measured into `film/beats.js`
